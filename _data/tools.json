@@ -728,6 +728,14 @@
     "url": "https://calculatemygrades.com/"
   },
   {
+    "category": "Education Tools",
+    "description": "Free Urdu library of 3,381+ Dars-e-Nizami and Deeni books: read PDFs in the browser or download, with sharh, notes and past papers, no signup.",
+    "featured": false,
+    "name": "Shuruhat Nizami Library",
+    "pricing": "Free",
+    "url": "https://shuruhatnizami.com/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
